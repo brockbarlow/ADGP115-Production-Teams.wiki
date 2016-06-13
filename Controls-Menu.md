@@ -1,1 +1,1 @@
-Detailed information about 
+Detailed information about the controls menu
