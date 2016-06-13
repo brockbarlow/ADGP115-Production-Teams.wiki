@@ -8,4 +8,6 @@ Detailed information about the main menu.
 
 **View Leaderboard**: This button will load the leaderboard screen
 
+**View Credits**: This button will load the credits screen
+
 **Exit Game**: This button will quit the application
