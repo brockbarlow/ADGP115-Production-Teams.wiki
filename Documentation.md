@@ -246,27 +246,32 @@ This script handles the movement of objects along the vertical axis.  The script
 II.0 Design Documentation
 II.1: Diagrams
 General Design of Game:
-![](https://docs.google.com/drawings/d/1ndlY4IagQFAqLnm0qrkq3YU0XTgs2h3vMRR3U3YpLVc/edit)
+
+https://docs.google.com/drawings/d/1ndlY4IagQFAqLnm0qrkq3YU0XTgs2h3vMRR3U3YpLVc/edit
+
 Game Scene HUD Design:
+https://docs.google.com/drawings/d/1Tkhq_AOkuk_Ilo9Lrg9nJ4UjmKXznfthlDc2J_u_P2Q/edit
 
 Collision Wall Setup:
+https://docs.google.com/drawings/d/1noRMsg0fMi3PQo3jhjP8CKRO8k_HZYkGVlds5DtW8_E/edit
 
 Title/Main Scene Setup:
-
+https://docs.google.com/drawings/d/1MpoEFbGow4NqMTlO-GZmTPwtLfTmxlg54_1x9rFOWfc/edit
 
 Controls scene setup:
-
+https://docs.google.com/drawings/d/11cUx_8ZCvYddKtfC-eRD1nCjUwNsG0a63tWfyxOJKvc/edit
 
 Win scene setup:
-
+https://docs.google.com/drawings/d/194aXmr7wLAflZgixSQE8eWzc-cQyprf9Gr9qqgyCjj4/edit
 
 Leaderboard scene setup:
+https://docs.google.com/drawings/d/1d6OyaL4vSq3AEiwgbKMYrYMw561HR3QI6V7cuqGrnjY/edit
 
 Credits scene setup:
-
+https://docs.google.com/drawings/d/1jSuHVQ_8MztVCt0b9VXeb5sgcYtb-OsYC-DR_1szZrc/edit
 
 Gameover scene setup:
-
+https://docs.google.com/drawings/d/1u0LODuYVc_IcuNYxitFo9uqb2BaGEzGjsdPW1eVuDS8/edit
 
 III.0 Implementation Documentation
 *(see “Scoure Code” section)*
