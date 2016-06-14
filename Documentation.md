@@ -269,7 +269,7 @@ Gameover scene setup:
 
 
 III.0 Implementation Documentation
-*(see “ADGP115 Code” document)*
+*(see “Scoure Code” section)*
 
 VI.0 Verification & Validation Documentation
 VI.1: Test Data
