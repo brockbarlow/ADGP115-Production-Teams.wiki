@@ -40,6 +40,7 @@ Summary:
 Theme - Base Defense
 
 Game will have - a Player, a Base, Enemies, Pickups, Upgrades, Rounds
+
 The Player - The player will have the ability to move around the base in a full circle rotation (clockwise and counter-clockwise). The player will also have the ability to shoot projectiles at enemies. The player will not have health and will not have armor.
 
 The Base - The base will have health and armor. Damage will harm the armor first then the health. If the base’s health hits zero, the user will be given a game over and they will have to reset the game. The base can be repaired and be given new armor during a resting phase (this will require gold to do).
