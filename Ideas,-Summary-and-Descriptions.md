@@ -48,7 +48,7 @@ The Base - The base will have health and armor. Damage will harm the armor first
 
 The Enemies - The enemies will attack the base. They will spawn off screen and travel towards the base. They will stop at a certain distance then attack by shooting projectiles. The projectiles will harm the base by a certain amount. Enemies do not have health, they will work off of a one-hit, one-kill system. Enemies will drop gold when killed.
 
-The Pickups - The pickups will be currency. The currency will be gold. After killing an enemy, they will drop gold. The gold will be pulled in by the base (like a magnet). The gold will be used to repair the base, provide new armor, increase the movement speed of the player, and the fire rate of the player. The base upgrades will persist after rounds but player upgrades will need to be rebought. Player upgrades will be active when the new round starts.
+_The Pickups - The pickups will be currency. The currency will be gold. After killing an enemy, they will drop gold. The gold will be pulled in by the base (like a magnet). The gold will be used to repair the base, provide new armor, increase the movement speed of the player, and the fire rate of the player. The base upgrades will persist after rounds but player upgrades will need to be rebought. Player upgrades will be active when the new round starts._
 
 The Upgrades - The upgrades will be applied to the player and base. The base can be repaired and be given new armor. The player can obtain a speed boost and/or a fire rate boost. Player upgrades will need to be rebought after each round while the base upgrades will persist after rounds. If the base has full health, that upgrade will not be purchasable. If the base has full armor, that upgrade will not be purchasable.
 
