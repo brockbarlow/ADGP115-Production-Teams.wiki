@@ -1,6 +1,7 @@
 **Ideas and Summary**:
 
 Ideas:
+
 Bird’s Eye View
 Base Health and “Armor”
 Player gets a character/sprite.
