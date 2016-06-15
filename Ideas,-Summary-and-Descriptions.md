@@ -3,21 +3,37 @@
 Ideas:
 
 Bird’s Eye View
+
 Base Health and “Armor”
+
 Player gets a character/sprite.
+
 Player character can move around the base (Clockwise/Counter Clockwise).
+
 Upgrade: Repairs for base
+
 Upgrades
+
 3D Graphics
+
 Controls: ‘A,’ ‘D,’ and mouse buttons
+
 Enemies appear from the sides of the screen.
+
 Enemies stop at a distance and fire projectiles.
+
 more enemies appear each wave as the game progresses.
+
 Win condition isn’t a thing. You just try to get a high score of the wave you are on.
+
 Gain money when an enemy is killed.
+
 At the end of each wave you are given the option to continue or upgrade.
+
 Upgrade: Temporary movement speed increase for player.
+
 Wave ends when all enemies are killed.
+
 Infinite ammo capacity. 
 
 Summary:
