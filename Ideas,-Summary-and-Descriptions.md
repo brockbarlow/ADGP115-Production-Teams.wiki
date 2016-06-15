@@ -37,6 +37,7 @@ Wave ends when all enemies are killed.
 Infinite ammo capacity. 
 
 Summary:
+
 Theme - Base Defense
 
 Game will have - a Player, a Base, Enemies, Pickups, Upgrades, Rounds
